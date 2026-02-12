@@ -210,8 +210,8 @@ This project is licensed under the MIT License - see the [LICENSE](LICENSE) file
 ## 📞 Contact
 
 For questions, suggestions, or feedback:
-- **Project Maintainer**: [Your Name]
-- **Email**: [your.email@example.com]
+- **Project Maintainer**: [vijay lokesh doni]
+- **Email**: [vijaylokeshvl@gmail.com]
 - **Repository**: [GitHub Repository Link]
 
 ---
